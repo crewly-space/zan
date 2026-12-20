@@ -2,6 +2,7 @@
 
 A small educational prototype with a Python control plane and a persistent Node.js execution plane. Both peers communicate using JSON-RPC 2.0 over newline-delimited stdin/stdout.
 
+
 ## Requirements
 
 - Node.js 24 LTS
