@@ -98,3 +98,4 @@ class Demo:
 
         failure = await self.send("worker-2", "failure", "[fail] Simulate failure")
         await self.wait(failure, "run.failed")
+        
