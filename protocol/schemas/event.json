@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["eventId", "agentId", "runId", "sequence", "type", "data"],
+  "properties": {
+    "eventId": {"type": "string"},
+    "agentId": {"type": "string"},
+    "runId": {"type": ["string", "null"]},
+    "sequence": {"type": "integer", "minimum": 1},
+    "type": {"enum": ["agent.started", "agent.status.changed", "session.created", "run.started", "message.delta", "message.completed", "tool.started", "tool.completed", "run.completed", "run.cancelled", "run.failed", "agent.terminated"]},
+    "data": {"type": "object"}
+  }
+}

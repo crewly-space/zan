@@ -1,0 +1,2 @@
+{"jsonrpc":"2.0","id":"py-1","method":"system.initialize","params":{"protocolVersion":"1.0","maxConcurrentAgents":4}}
+{"jsonrpc":"2.0","id":"py-1","result":{"protocolVersion":"1.0","runtimeVersion":"0.1.0","providers":["mock","opencode"],"status":"ready"}}
